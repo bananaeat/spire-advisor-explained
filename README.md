@@ -1,5 +1,7 @@
 # Spire Advisor Explained
 
+![Spire Advisor Explained Cover](workshop/cover_hd.jpg)
+
 **《杀戮尖塔 2》（Slay the Spire 2）的 AI 决策可解释性伴生模组** —— 挂载在 [SpireAdvisor](https://github.com/YuuLuo/spire-advisor) 旁边，用大白话和精确的因果测算，让你看懂 SpireNet 神经网络**为什么这么选、选哪个更稳、以及当前卡组最想要什么牌和遗物**。
 
 An in-game explainability companion mod for [SpireAdvisor](https://github.com/YuuLuo/spire-advisor) in *Slay the Spire 2*. Docks cleanly beside the SpireAdvisor HUD and reveals **why** the neural network prefers one choice over another — zero-touch, read-only, Steam Workshop ready.

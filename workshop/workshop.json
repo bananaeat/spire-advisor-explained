@@ -1,0 +1,10 @@
+{
+  "title": "Spire Advisor Explained — AI 决策可解释性面板",
+  "description": "【Spire Advisor Explained — AI 决策可解释性面板】\n\n挂载在 SpireAdvisor 旁边的游戏内原生解释面板（完全只读、不改存档、不侵入原 Mod 文件），帮你真正看懂 AI 神经网络为什么这样选：\n\n■ 核心功能\n1. 各选项选后整局通关率：在选牌奖励、商店、火堆、删牌/升级界面，精确模拟每个选项（含跳过）选完后的整局胜率及差值，点击其他选项即可切换对比。\n2. 51 桶局势走势图：可视化展示 AI 对整局结果的概率分布预测，一眼识别「稳操胜券」「波动较大」还是「双峰暴毙风险」。\n3. 关键影响因素（留一法）：逐一测算每张牌（多张同名牌按单张测算）、遗物、药水、场上敌人、幕终 Boss 和前方未知地图路线对当前决策的推力。\n4. 哪块 AI 专用大脑在起作用：消融 SpireNet 内置的宏观规划 / 战斗战术 / 卡组构筑 / 遗物机制 / 职业专精模块，定位主导因素。\n5. 最想要的牌 / 遗物（加一法）：试加本职业全部可抓卡牌与可获遗物，列出最能提升当前卡组整局通关率的 Top 3（同牌组自动缓存，战斗内 0ms 复用）。\n6. 游戏内设置面板 & 自动防卡顿：点击面板顶部「设置」可自由开关战斗中实时计算、加一法、选项通关率、模块消融与 51 桶图；收起、按 F12 或隐藏 SpireAdvisor 时自动同步隐藏并立即中止后台计算，不卡自动爬塔。\n\n■ 前置要求\n- 需要先订阅并启用 SpireAdvisor（并按其说明放好 .pt 模型权重）\n- 快捷键：F12 独立显隐解释面板；隐藏 SpireAdvisor 时也会自动同步隐藏。\n\n---\n\n[English]\nSpire Advisor Explained is a zero-touch, read-only explainability companion HUD docked beside SpireAdvisor for Slay the Spire 2:\n- Per-option post-choice P(Win) on Card Rewards, Shops, Rest Sites, and Deck Removal/Upgrade screens\n- 51-bin HL-Gauss distributional value histogram & risk diagnosis\n- Batched Entity Leave-One-Out causal attribution (per-copy deck cards, relics, potions, enemies, Act Boss, upcoming map)\n- White-box residual module ablation\n- Cached Add-One-In Wishlist (top 3 most wanted cards & relics for your current deck)\n- In-game Settings panel (toggle combat compute, wishlist, option P(Win), module ablation, histogram, and auto-pause when hidden/collapsed)\n\nRequires SpireAdvisor. Press F12 to toggle; automatically hides and pauses compute when SpireAdvisor is hidden or collapsed.",
+  "visibility": "private",
+  "tags": [
+    "UI",
+    "Quality of Life"
+  ],
+  "changeNote": "v1.0.0: Initial release — per-option P(Win), 51-bin value distribution, batched entity LOO, white-box module ablation, cached Add-One-In wishlist, and in-game settings panel."
+}
