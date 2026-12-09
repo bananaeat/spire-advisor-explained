@@ -71,6 +71,13 @@ An in-game explainability companion mod for [SpireAdvisor](https://github.com/Yu
 
 ---
 
+## 贡献者 / Contributors
+
+- **bananaeat** — Creator & Maintainer
+- **Gemini** — Contributor
+
+---
+
 ## 开源协议 / License
 
 [MIT License](LICENSE). 本项目为 [SpireAdvisor](https://github.com/YuuLuo/spire-advisor) 的独立伴生可解释性模组，与原游戏开发商 Mega Crit 及 SpireAdvisor 原作者无隶属关系。
