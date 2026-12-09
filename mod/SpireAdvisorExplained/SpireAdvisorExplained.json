@@ -1,0 +1,12 @@
+{
+  "id": "SpireAdvisorExplained",
+  "name": "Spire Advisor Explained — AI 决策可解释性面板",
+  "author": "bananaeat",
+  "description": "Companion explainability HUD docked beside SpireAdvisor for Slay the Spire 2: per-option post-choice P(Win), 51-bin HL-Gauss value distribution, batched entity Leave-One-Out attribution, white-box module ablation, Add-One-In wishlist (most wanted cards & relics), and an in-game settings panel. Zero-touch PYTHONPATH hook — never modifies SpireAdvisor files or game saves.",
+  "version": "1.0.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": ["SpireAdvisor"],
+  "affects_gameplay": false,
+  "min_game_version": "0.114.0"
+}

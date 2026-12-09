@@ -1,0 +1,12 @@
+bin/
+obj/
+dist/
+**/__pycache__/
+*.pyc
+*.pyo
+*.old.*
+*.tmp
+*.config.json
+loc_cache.json
+.vs/
+.idea/
